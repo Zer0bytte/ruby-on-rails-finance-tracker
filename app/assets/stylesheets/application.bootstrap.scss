@@ -1,0 +1,6 @@
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons';
+
+nav.navbar .navbar-brand {
+    font-size: 5rem !important; // Use !important temporarily just to test if it works
+}
