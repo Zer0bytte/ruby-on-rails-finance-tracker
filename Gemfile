@@ -42,7 +42,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 gem "devise"
-gem "bootstrap_form", "~> 5.0"
+gem "bootstrap_form", "~> 5.6"
 gem "devise-bootstrap-form"
 gem "httparty"
 gem "alphavantage"
